@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Faculty Dashboard</h1>
+    <h2>Mark Attendance</h2>
+    <form id="attendanceForm">
+      <table>
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Present</th>
+          </tr>
+        </thead>
+        <tbody id="studentList"></tbody>
+      </table>
+      <button type="submit">Submit Attendance</button>
+    </form>
+    <p id="statusMsg"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
